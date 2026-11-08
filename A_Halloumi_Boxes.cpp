@@ -15,6 +15,7 @@ int main()
         }
 
         vector<long long> copy_a = a; 
+        
         sort(copy_a.begin(), copy_a.end()); 
         if (copy_a == a || k > 1)
             cout << "YES" << endl; 
